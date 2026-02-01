@@ -1,0 +1,7 @@
+models:
+  - name: dim_users
+    columns:
+      - name: user_id,
+        test:
+          - not_null
+          - unique
